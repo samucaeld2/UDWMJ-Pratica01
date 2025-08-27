@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(37, 10, 56);
+    color: aliceblue;
+}
+
+/*
+
+#container{
+    position: relative;
+    align-items: baseline;
+}
+
+#textoImg{
+    align-items: baseline;
+}
+
+#Foto{
+    align-items: baseline;
+}
+
+*/
+
+
+#textoImg{
+    color: brown;
+    font-size: 2rem;
+}
+
+.container{
+    display: flex;
+    gap: 10px;
+    border-top: 20%;
+    border-color: black;
+}
+
+
+
+
+.MainText{
+    color: rgb(132, 132, 250);
+}
+
+
+#categorias1{
+    border-bottom-left-radius: 1%;
+    border-color: black;
+
+}
